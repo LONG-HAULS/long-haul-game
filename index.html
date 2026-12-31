@@ -4,12 +4,12 @@
 <main>
 <section class="hero"><p class="kicker">TEXAS-TO-EVERYWHERE</p><h1 class="logo">LONG<br>HAUL</h1><p class="tag">Interstate hauling · Realistic trucks · Garages · Convoys</p>
 <nav class="menu" aria-label="Main menu">
-<button class="primary" data-go="servers">▶ PLAY</button>
+<a class="primary" href="drive.html" style="text-decoration:none;text-align:center">▶ PLAY — Drive Texas</a>
 <button data-go="servers">🚛 CONVOYS</button>
 <button data-go="garage">🔧 GARAGE</button>
 <button data-go="settings">⚙ SETTINGS</button>
 <button data-go="credits">★ CREDITS</button></nav>
-<p class="honest">Lobby milestone — multiplayer servers are preview data, not live yet. No backend in this repo.</p></section>
+<p class="honest">Playable 3D Texas driving game in browser. Multiplayer servers preview; Cloudflare Worker config in cloudflare/.</p></section>
 
 <section id="servers" class="panel"><h2>Server Browser</h2><div class="row"><input id="search" type="search" placeholder="Search servers, cities, routes…" aria-label="Search servers"><select id="filter"><option value="">All modes</option><option>Convoy</option><option>Freeroam</option><option>Jobs</option></select></div><div id="serverList" class="cards"></div><p id="serverMsg" role="status"></p></section>
 

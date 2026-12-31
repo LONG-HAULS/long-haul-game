@@ -26,3 +26,7 @@ Driving world, interiors, customization/paint/liveries/wheels/engines, garages &
 `node tests/test.mjs`
 
 © Jayden Imel. See LICENSE.
+
+
+## Playable browser game
+Open `drive.html` — 3D Texas highway (Babylon.js), semi + dry van, traffic, jobs Dallas→Houston etc, WASD/touch, cameras. Cloudflare Worker in `cloudflare/` (`npx wrangler deploy`, needs sign-in).
