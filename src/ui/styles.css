@@ -1,0 +1,18 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:#0b1220;color:#fff;overflow-x:hidden}body.big{font-size:19px}
+.bg{position:fixed;inset:0;z-index:-1;background:linear-gradient(#1b3a6b 0%,#b45309 55%,#111827 56%)}.sun{position:absolute;right:12%;top:12%;width:90px;height:90px;border-radius:50%;background:#fde68a;box-shadow:0 0 80px #f59e0b}
+.mesa{position:absolute;bottom:44%;height:90px;background:#7c2d12;clip-path:polygon(8% 100%,18% 20%,82% 20%,94% 100%)}.m1{left:-4%;width:46%}.m2{right:-6%;width:52%;background:#9a3412}
+.road{position:absolute;left:50%;bottom:0;width:70vw;height:46%;transform:translateX(-50%);background:#1f2937;clip-path:polygon(42% 0,58% 0,100% 100%,0 100%)}
+.road:after{content:"";position:absolute;left:49.4%;top:0;width:1.2%;height:100%;background:repeating-linear-gradient(#facc15 0 26px,transparent 26px 52px)}
+.truckSil{position:absolute;left:50%;bottom:16%;transform:translateX(-50%);font-size:92px;filter:drop-shadow(0 14px 14px #0009);animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateX(-50%) translateY(-5px)}}body.still .truckSil{animation:none}@media(prefers-reduced-motion:reduce){.truckSil{animation:none}}
+.top{display:flex;justify-content:space-between;gap:10px;padding:14px 18px;background:#0008;backdrop-filter:blur(8px);position:sticky;top:0;z-index:5}.brand{font-weight:900;letter-spacing:.12em}.star{color:#facc15}.driverChip{color:#bfdbfe;font-size:14px}
+main{max-width:1120px;margin:auto;padding:18px}.hero{text-align:center;padding:34px 10px 20px}.kicker{letter-spacing:.35em;color:#fde68a;font-weight:800}
+.logo{font-size:clamp(58px,13vw,132px);line-height:.88;margin:6px 0;font-weight:1000;letter-spacing:.04em;background:linear-gradient(180deg,#fff,#cbd5e1 38%,#64748b 52%,#e2e8f0 66%,#94a3b8);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 5px 0 #0009) drop-shadow(0 12px 22px #000a)}
+.tag{font-size:clamp(16px,3vw,22px);text-shadow:0 2px 8px #000}.menu{display:grid;gap:12px;max-width:430px;margin:26px auto}
+button{font:inherit;font-weight:900;letter-spacing:.08em;padding:16px 20px;border-radius:14px;border:2px solid #ffffff55;background:#0f172acc;color:#fff;cursor:pointer;min-height:52px}button:hover,button:focus-visible{border-color:#facc15;transform:translateY(-1px)}
+.menu .primary{background:linear-gradient(180deg,#f59e0b,#b45309);font-size:24px;border-color:#fde68a}.honest{color:#e5e7eb;text-shadow:0 2px 6px #000}
+.panel{background:#0f172ae6;border:1px solid #ffffff33;border-radius:20px;padding:20px;margin:22px 0;scroll-margin-top:76px}.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+input,select{font:inherit;padding:13px;border-radius:12px;border:1px solid #ffffff55;background:#020617;color:#fff;min-height:50px}.row input{flex:1;min-width:200px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:#1e293b;border:2px solid transparent;border-radius:16px;padding:16px}.card.sel{border-color:#facc15}.card h3{margin:6px 0}.card p{color:#cbd5e1}.icon{font-size:44px}
+label{display:flex;gap:10px;align-items:center;margin:14px 0}footer{text-align:center;padding:24px;color:#e5e7eb}footer a{color:#fde68a}
+@media(max-width:640px){.kicker{letter-spacing:.18em;font-size:13px}.sun{width:56px;height:56px;right:6%;top:9%}.driverChip{display:none}.truckSil{font-size:64px;bottom:22%}.cards{grid-template-columns:1fr}.menu{max-width:100%}}

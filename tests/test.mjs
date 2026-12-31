@@ -1,0 +1,10 @@
+import fs from 'node:fs';import assert from 'node:assert';
+let n=0;const t=(name,fn)=>{fn();n++;console.log('ok',name)};
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+t('structure',()=>{for(const p of ['index.html','README.md','LICENSE','.gitignore','docs/GAME_DESIGN.md','docs/ROADMAP.md','docs/CONTROLS.md','src/core/data.js','src/ui/app.js','src/ui/styles.css','.github/workflows/deploy.yml'])assert.ok(fs.existsSync(new URL('../'+p,import.meta.url)),p)});
+t('menu',()=>{const h=read('index.html');for(const s of ['LONG','PLAY','CONVOYS','GARAGE','SETTINGS','CREDITS','TEXAS-TO-EVERYWHERE','Server Browser','Driver Role','Vehicle Selection'])assert.ok(h.includes(s),s)});
+t('honest multiplayer',()=>{assert.ok(read('index.html').includes('not live yet'));assert.ok(read('README.md').includes('no backend'))});
+t('data',()=>{const d=read('src/core/data.js');for(const s of ['Day Cab','Sleeper','Dry Van','Refrigerated','Flatbed','Tanker','Livestock','Heavy Equipment','Owner-Operator'])assert.ok(d.includes(s),s)});
+t('responsive+accessibility',()=>{const c=read('src/ui/styles.css');assert.ok(c.includes('@media(max-width:640px)'));assert.ok(c.includes('prefers-reduced-motion'));assert.ok(read('index.html').includes('viewport'))});
+t('no backend code',()=>{const all=['index.html','src/ui/app.js','src/core/data.js'].map(read).join('');assert.ok(!/supabase|firebase/i.test(all))});
+console.log(n+'/'+n+' tests passed');

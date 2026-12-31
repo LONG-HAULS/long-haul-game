@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>LONG HAUL — Texas to Everywhere</title><meta name="description" content="LONG HAUL American trucking game lobby"><link rel="stylesheet" href="src/ui/styles.css"></head>
+<body><div class="bg" aria-hidden="true"><div class="sun"></div><div class="mesa m1"></div><div class="mesa m2"></div><div class="road"></div><div class="truckSil">🚛</div></div>
+<header class="top"><div class="brand"><span class="star">★</span> LONG HAUL</div><div class="driverChip" id="driverChip">Guest Driver · Level 1</div></header>
+<main>
+<section class="hero"><p class="kicker">TEXAS-TO-EVERYWHERE</p><h1 class="logo">LONG<br>HAUL</h1><p class="tag">Interstate hauling · Realistic trucks · Garages · Convoys</p>
+<nav class="menu" aria-label="Main menu">
+<button class="primary" data-go="servers">▶ PLAY</button>
+<button data-go="servers">🚛 CONVOYS</button>
+<button data-go="garage">🔧 GARAGE</button>
+<button data-go="settings">⚙ SETTINGS</button>
+<button data-go="credits">★ CREDITS</button></nav>
+<p class="honest">Lobby milestone — multiplayer servers are preview data, not live yet. No backend in this repo.</p></section>
+
+<section id="servers" class="panel"><h2>Server Browser</h2><div class="row"><input id="search" type="search" placeholder="Search servers, cities, routes…" aria-label="Search servers"><select id="filter"><option value="">All modes</option><option>Convoy</option><option>Freeroam</option><option>Jobs</option></select></div><div id="serverList" class="cards"></div><p id="serverMsg" role="status"></p></section>
+
+<section id="driver" class="panel"><h2>Driver Role</h2><div id="roles" class="cards"></div></section>
+<section id="garage" class="panel"><h2>Vehicle Selection</h2><div class="row"><select id="cabFilter"><option value="">All cabs</option><option>Day Cab</option><option>Sleeper</option></select><select id="trailerFilter"><option value="">All trailers</option><option>Dry Van</option><option>Refrigerated</option><option>Flatbed</option><option>Tanker</option><option>Livestock</option><option>Heavy Equipment</option></select></div><div id="vehicles" class="cards"></div></section>
+
+<section id="settings" class="panel"><h2>Settings & Accessibility</h2><label>Graphics <select id="gfx"><option>Balanced</option><option>High</option><option>Ultra</option></select></label><label><input type="checkbox" id="bigText"> Large text</label><label><input type="checkbox" id="reduceMotion"> Reduce motion</label><label><input type="checkbox" id="sound" checked> Sound</label><button id="saveSettings">Save settings</button><p id="settingsMsg"></p></section>
+<section id="credits" class="panel"><h2>Credits</h2><p>LONG HAUL by Jayden Imel (Ji) · Palmy Flask. Original game, original trucks — no licensed vehicle brands.</p><p>Planned: dealerships, customization, interiors, weather, day/night, live convoys.</p></section>
+</main>
+<footer>LONG HAUL © Jayden Imel · <a href="docs/GAME_DESIGN.md">Game Design</a> · <a href="docs/ROADMAP.md">Roadmap</a> · <a href="docs/CONTROLS.md">Controls</a></footer>
+<script src="src/core/data.js"></script><script src="src/ui/app.js"></script></body></html>
